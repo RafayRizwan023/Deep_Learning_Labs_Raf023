@@ -1,6 +1,6 @@
-# [Course Name] Labs
+# Deep Learning Course Labs 2026
 
-This repository contains my lab work for **[course name / code]** at [school], [semester and year].
+This repository contains my lab work for Deep learning Course at SMME,NUST.
 
 ## About the labs
 
